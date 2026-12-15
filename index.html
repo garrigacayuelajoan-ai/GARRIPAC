@@ -12,7 +12,9 @@
 <body>
 
     <header>
-        <a class="marca" href="index.html">GARRIPAC</a>
+        <a class="marca" href="index.html">
+    <img src="logo.png" alt="GARRIPAC">
+</a>
 
         <nav>
             <a href="#inici">Inici</a>
@@ -24,7 +26,7 @@
     </header>
 
     <section id="inici" class="portada">
-        <h1>GARRIPAC</h1>
+        <img class="logo-portada" src="logo.png" alt="GARRIPAC Estudis Tècnics">
         <h2>Estudi d'Arquitectura Tècnica</h2>
 
         <p>Precisió, innovació i compromís.</p>
@@ -149,3 +151,33 @@
 
 </html>
 
+/* LOGOTIP CORPORATIU */
+
+.marca img {
+    width: 150px;
+    height: auto;
+}
+
+.logo-portada {
+    width: 400px;
+    max-width: 90%;
+    height: auto;
+}
+
+/* COLORS CORPORATIUS */
+
+.boto {
+    background-color: #005580;
+}
+
+.boto:hover {
+    background-color: #003b59;
+}
+
+nav a:hover {
+    color: #005580;
+}
+
+.portada {
+    background-color: #f5f5f5;
+} 
