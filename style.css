@@ -236,6 +236,25 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+
+
+
+        /* FOTOGRAFIES DE L'ESTAT ORIGINAL */
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.galeria img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
         height: 300px;
     }
 }
