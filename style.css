@@ -259,3 +259,23 @@ footer {
     }
 }
 
+
+
+
+
+/* TAULA DE PRESSUPOST */
+
+table th,
+table td {
+    padding: 14px;
+    border-bottom: 1px solid #dddddd;
+}
+
+table th {
+    background-color: #eeeeee;
+}
+
+table {
+    font-size: 16px;
+}
+
