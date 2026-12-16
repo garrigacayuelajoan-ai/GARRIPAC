@@ -134,7 +134,8 @@
      alt="Reforma nòrdica, perspectiva 1">
 
 <img src="WhatsApp Image 2026-12-13 at 19.52.05 - copia.jpeg"
-     alt="Reforma nòrdica, perspectiva 2">
+     <h3>Pressupost: 2.625,51 €</h3>
+<p>IVA inclòs</p>
 
             </article>
 
@@ -151,7 +152,8 @@
      alt="Reforma moderna, perspectiva 1">
 
 <img src="WhatsApp Image 2026-12-13 at 19.57.21.jpeg"
-     alt="Reforma moderna, perspectiva 2">
+     <h3>Pressupost: 3.106,84 €</h3>
+<p>IVA inclòs</p>
 
             </article>
 
@@ -168,7 +170,8 @@
      alt="Reforma mediterrània, perspectiva 1">
 
 <img src="WhatsApp Image 2026-12-13 at 20.17.35 (1).jpeg"
-     alt="Reforma mediterrània, perspectiva 2">
+     <h3>Pressupost: 4.185,54 €</h3>
+<p>IVA inclòs</p>
 
             </article>
 
@@ -183,7 +186,37 @@
             propostes de reforma mitjançant Python.
         </p>
 
-        <!-- Gràfic interactiu dels pressupostos -->
+        <div style="max-width: 800px; margin: auto;">
+    <canvas id="graficPressupostos"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    new Chart(document.getElementById('graficPressupostos'), {
+        type: 'bar',
+        data: {
+            labels: ['Nòrdic', 'Modern', 'Mediterrani'],
+            datasets: [{
+                label: 'Pressupost amb IVA (€)',
+                data: [2625.51, 3106.84, 4185.54],
+                backgroundColor: [
+                    '#d8c8b3',
+                    '#909090',
+                    '#5689b0'
+                ]
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true
+                }
+            }
+        }
+    });
+</script>
 
     </section>
 
