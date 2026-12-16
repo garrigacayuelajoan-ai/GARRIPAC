@@ -95,7 +95,61 @@
             necessàries per a la reconstrucció.
         </p>
 
-        <!-- Resultats dels amidaments -->
+        <p>
+    Dimensions exteriors estimades: 1,80 × 1,80 m.
+    Alçada del mur: 0,25 m.
+    Gruix del mur: 0,12 m.
+</p>
+
+<div class="targetes">
+
+    <article class="targeta">
+        <h3>Perímetre exterior</h3>
+        <h2>7,20 m</h2>
+    </article>
+
+    <article class="targeta">
+        <h3>Superfície exterior</h3>
+        <h2>1,80 m²</h2>
+    </article>
+
+    <article class="targeta">
+        <h3>Superfície superior</h3>
+        <h2>0,81 m²</h2>
+    </article>
+
+    <article class="targeta">
+        <h3>Superfície total</h3>
+        <h2>2,61 m²</h2>
+    </article>
+
+    <article class="targeta">
+        <h3>Volum total dels murs</h3>
+        <h2>0,202 m³</h2>
+    </article>
+
+    <article class="targeta">
+        <h3>Nombre de maons</h3>
+        <h2>112 unitats</h2>
+    </article>
+
+    <article class="targeta">
+        <h3>Volum dels maons</h3>
+        <h2>0,155 m³</h2>
+    </article>
+
+    <article class="targeta">
+        <h3>Quantitat de morter</h3>
+        <h2>47,04 L</h2>
+    </article>
+
+</div>
+
+<p>
+    Els resultats s'han obtingut a partir de
+    dimensions estimades i estan pendents de
+    validació mitjançant amidaments reals.
+</p>
 
     </section>
 
@@ -153,14 +207,153 @@
             i dels treballs previstos.
         </p>
 
-        <!-- Pressupost exterior -->
+        <table style="width: 100%; max-width: 800px; margin: auto; border-collapse: collapse;">
+
+    <tr>
+        <th style="text-align: left;">Partida</th>
+        <th style="text-align: right;">Import</th>
+    </tr>
+
+    <tr>
+        <td>Demolició</td>
+        <td style="text-align: right;">36,29 €</td>
+    </tr>
+
+    <tr>
+        <td>Gestió de residus</td>
+        <td style="text-align: right;">65,00 €</td>
+    </tr>
+
+    <tr>
+        <td>Retirada de la terra</td>
+        <td style="text-align: right;">40,00 €</td>
+    </tr>
+
+    <tr>
+        <td>Preparació de la base</td>
+        <td style="text-align: right;">45,00 €</td>
+    </tr>
+
+    <tr>
+        <td>Maons</td>
+        <td style="text-align: right;">95,20 €</td>
+    </tr>
+
+    <tr>
+        <td>Morter</td>
+        <td style="text-align: right;">30,58 €</td>
+    </tr>
+
+    <tr>
+        <td>Mà d'obra</td>
+        <td style="text-align: right;">168,00 €</td>
+    </tr>
+
+    <tr>
+        <td>Recol·locació de la terra</td>
+        <td style="text-align: right;">40,00 €</td>
+    </tr>
+
+    <tr>
+        <td>Neteja final</td>
+        <td style="text-align: right;">25,00 €</td>
+    </tr>
+
+    <tr>
+        <td><strong>Total sense IVA</strong></td>
+        <td style="text-align: right;">545,06 €</td>
+    </tr>
+
+    <tr>
+        <td>IVA (21 %)</td>
+        <td style="text-align: right;">114,46 €</td>
+    </tr>
+
+    <tr style="background-color: #005580; color: white;">
+        <td><strong>TOTAL AMB IVA</strong></td>
+        <td style="text-align: right;">
+            <strong>659,53 €</strong>
+        </td>
+    </tr>
+
+</table>
+
+<p>
+    Pressupost estimatiu de la reconstrucció.
+    No inclou el subministrament ni la plantació
+    del nou arbre.
+</p>
 
     </section>
 
     <section>
         <h2>Anàlisi econòmica</h2>
 
-        <!-- Gràfic interactiu exterior -->
+        <div style="max-width: 500px; margin: auto;">
+    <canvas id="graficExterior"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    new Chart(document.getElementById('graficExterior'), {
+        type: 'doughnut',
+        data: {
+            labels: [
+                'Demolició',
+                'Gestió de residus',
+                'Retirada de la terra',
+                'Preparació de la base',
+                'Maons',
+                'Morter',
+                "Mà d'obra",
+                'Recol·locació de la terra',
+                'Neteja final'
+            ],
+            datasets: [{
+                label: 'Cost sense IVA (€)',
+                data: [
+                    36.288,
+                    65,
+                    40,
+                    45,
+                    95.20,
+                    30.576,
+                    168,
+                    40,
+                    25
+                ],
+                backgroundColor: [
+                    '#183b56',
+                    '#306b91',
+                    '#6098b5',
+                    '#a4c4d5',
+                    '#a66b48',
+                    '#d4b89c',
+                    '#555555',
+                    '#999999',
+                    '#cccccc'
+                ]
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'bottom'
+                },
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            return context.label + ': ' +
+                            context.raw.toFixed(2) + ' €';
+                        }
+                    }
+                }
+            }
+        }
+    });
+</script>
 
     </section>
 
@@ -200,3 +393,22 @@
 </body>
 
 </html>
+
+<p>
+    La reconstrucció de l'escocell presenta
+    un pressupost total de 659,53 € amb IVA inclòs.
+</p>
+
+<p>
+    La mà d'obra és la partida més important,
+    amb un cost de 168,00 €, que representa
+    aproximadament el 30,82 % del pressupost
+    sense IVA.
+</p>
+
+<p>
+    El cost dels maons i del morter és de
+    125,78 €, mentre que la resta del pressupost
+    correspon als treballs de demolició,
+    preparació, gestió de residus i acabats.
+</p>
