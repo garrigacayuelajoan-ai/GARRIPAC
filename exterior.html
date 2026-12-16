@@ -289,7 +289,7 @@
     <section>
         <h2>Anàlisi econòmica</h2>
 
-        <div style="max-width: 500px; margin: auto;">
+        <div style="max-width: 900px; margin: auto;">
     <canvas id="graficExterior"></canvas>
 </div>
 
@@ -297,7 +297,7 @@
 
 <script>
     new Chart(document.getElementById('graficExterior'), {
-        type: 'doughnut',
+        type: 'bar',
         data: {
             labels: [
                 'Demolició',
@@ -338,6 +338,11 @@
         },
         options: {
             responsive: true,
+scales: {
+    y: {
+        beginAtZero: true
+    }
+},
             plugins: {
                 legend: {
                     position: 'bottom'
