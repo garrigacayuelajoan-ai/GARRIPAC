@@ -205,6 +205,37 @@ footer {
     }
 
     iframe {
+
+
+
+
+
+        /* GALERIA DE FOTOGRAFIES */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.galeria img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.targeta img {
+    width: 100%;
+    height: auto;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
         height: 300px;
     }
 }
